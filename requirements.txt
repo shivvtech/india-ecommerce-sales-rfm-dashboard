@@ -1,0 +1,4 @@
+﻿gunicorn
+pandas
+numpy
+plotly
